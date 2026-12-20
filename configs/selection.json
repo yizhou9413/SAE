@@ -1,0 +1,15 @@
+{
+  "train_size": 85109,
+  "val_size": 18179,
+  "seed_size": 8511,
+  "seeds": [0, 1, 2],
+  "tolerance_us": 10000,
+  "budgets": [
+    {"percent": 15, "gap_s": 2, "pool_size": 27283},
+    {"percent": 25, "gap_s": 1, "pool_size": 46623},
+    {"percent": 50, "gap_s": 0.5, "pool_size": 85109}
+  ],
+  "val_pdms_size": 4000,
+  "val_pdms_seed": 20261220,
+  "val_pdms_sha256": "2f25d36166c2ced546f9f4da287b7b8647bdd0fff6c2eb24d8bad21c3c82c85a"
+}

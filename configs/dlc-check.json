@@ -1,0 +1,14 @@
+{
+  "expected_output_gb": 2,
+  "tasks": [
+    {
+      "name": "sae_tf_v11_check",
+      "profile": "python",
+      "workdir": "/mnt/data/pre-research/users/gac_zhouyi/SAE",
+      "command": "bash scripts/training/run.sh check"
+    }
+  ],
+  "unverified": [
+    "DLC 镜像内 Python 3.12、PPU 驱动、git 及 CPFS 挂载权限需要远端实测。python 模板运行时读取共享项目代码。"
+  ]
+}

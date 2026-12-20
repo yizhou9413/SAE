@@ -1,0 +1,9 @@
+[submodule "navsim"]
+	path = navsim
+	url = https://github.com/autonomousvision/navsim.git
+[submodule "navsim-v1"]
+	path = navsim-v1
+	url = https://github.com/autonomousvision/navsim.git
+[submodule "nuplan-devkit"]
+	path = nuplan-devkit
+	url = https://github.com/motional/nuplan-devkit.git

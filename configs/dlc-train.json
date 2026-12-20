@@ -1,0 +1,14 @@
+{
+  "expected_output_gb": 5,
+  "tasks": [
+    {
+      "name": "sae_tf_v11_1k_seed0",
+      "profile": "python",
+      "workdir": "/mnt/data/pre-research/users/gac_zhouyi/SAE",
+      "command": "bash scripts/training/run.sh train --train-size 1000 --val-size 64 --batch-size 16 --epochs 1 --seed 0 --workers 4 --precision 32-true"
+    }
+  ],
+  "unverified": [
+    "先核对同镜像的环境检查结果和 CPFS 权限。脚本和 Python 源码来自共享目录。"
+  ]
+}
